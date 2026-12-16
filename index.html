@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ali Hasan — Desktop Software Developer, Android ROM Engineer & Systems Specialist</title>
+  <meta name="description" content="Personal portfolio of Ali Hasan (MSCS). Creator of SceneSlice (AI scene splitter), Ali TTS Studio (desktop neural speech generator), and AliVid (automated desktop video assembler). Android ROM developer (FeatherROM, JARVIS-ROM) and freelance web server & WordPress engineer.">
+  <meta name="keywords" content="Ali Hasan, SceneSlice, Ali TTS Studio, AliVid, FeatherROM, JARVIS-ROM, Android ROM Developer, Web Server Maintenance, WordPress Bug Fixes, MSCS">
+  <meta name="author" content="Ali Hasan">
+
+  <!-- Open Graph / Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://alihasan7671.github.io/">
+  <meta property="og:title" content="Ali Hasan — Software Engineer & Systems Specialist">
+  <meta property="og:description" content="Explore desktop creator workstations (SceneSlice, Ali TTS Studio, AliVid), custom Android OS projects, and freelance web server solutions.">
+  <meta property="og:image" content="assets/sceneslice.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Ambient background glow -->
+  <div class="ambient-mesh"></div>
+
+  <!-- Navigation -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#" class="brand-link" aria-label="Ali Hasan Home">
+        <div class="brand-avatar">AH</div>
+        <div class="brand-info">
+          <span class="brand-name">Ali Hasan</span>
+          <span class="brand-status">
+            <span class="status-dot"></span> Available for Projects
+          </span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#apps" class="nav-link">Software & Apps</a></li>
+          <li><a href="#roms" class="nav-link">Android ROMs</a></li>
+          <li><a href="#services" class="nav-link">Freelance Services</a></li>
+          <li><a href="#about" class="nav-link">About & Stack</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#apps" class="btn-nav-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Get Desktop Apps
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-pill">
+          <span class="badge badge-brand">MSCS Graduate</span>
+          <span>Desktop Software • Android OS • Linux Infrastructure</span>
+        </div>
+
+        <h1 class="hero-title">
+          Building <span class="gradient-text">high-speed desktop tools,</span> custom Android ROMs &amp; robust web infrastructure.
+        </h1>
+
+        <p class="hero-lead">
+          Hi, I'm <strong>Ali Hasan</strong>. I engineer specialized desktop workstations for creators, build custom Android operating systems (FeatherROM, JARVIS-ROM), and solve complex web server and hosting challenges for clients worldwide.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#apps" class="btn btn-primary btn-lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Explore Desktop Apps
+          </a>
+          <a href="#services" class="btn btn-secondary btn-lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+              <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+              <line x1="6" y1="6" x2="6.01" y2="6"></line>
+              <line x1="6" y1="18" x2="6.01" y2="18"></line>
+            </svg>
+            Freelance Services
+          </a>
+          <a href="https://github.com/AliHasan7671" target="_blank" rel="noopener noreferrer" class="btn btn-brand-soft btn-lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+            GitHub (@AliHasan7671)
+          </a>
+        </div>
+
+        <!-- Key Metrics Strip -->
+        <div class="hero-stats">
+          <div class="stat-card">
+            <div class="stat-number">3 Apps</div>
+            <div class="stat-label">Desktop Creator Suite</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">90+</div>
+            <div class="stat-label">GitHub Repositories</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">400+</div>
+            <div class="stat-label">Neural Voices Library</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">MSCS</div>
+            <div class="stat-label">Computer Science Degree</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Applications Section -->
+  <section class="section section-alt" id="apps">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Desktop Workstations</span>
+        <h2 class="section-title">High-Performance Creator Tools</h2>
+        <p class="section-desc">
+          Native Windows desktop applications engineered for speed, hardware acceleration, and zero workflow interruptions.
+        </p>
+      </div>
+
+      <div class="apps-grid">
+        <!-- App 1: SceneSlice -->
+        <article class="app-card" id="sceneslice">
+          <div class="app-preview-col">
+            <a href="assets/sceneslice.png" class="app-image-wrap" data-lightbox data-caption="SceneSlice — Intelligent Scene Splitting &amp; B-Roll Extraction Workstation" title="Click to view full screenshot in lightbox">
+              <img src="assets/sceneslice.png" alt="SceneSlice Video Splitter Interface" class="app-image" loading="lazy">
+            </a>
+            <div class="app-floating-badge">
+              <span class="status-dot"></span> NVIDIA NVENC &amp; CUDA Accelerated
+            </div>
+          </div>
+
+          <div class="app-info-col">
+            <div>
+              <div class="app-top-meta">
+                <span class="badge badge-brand">Windows 64-bit Workstation</span>
+                <span class="badge badge-neutral">Windows 10 / 11</span>
+                <span class="badge badge-emerald">Batch Pipeline</span>
+              </div>
+              <h3 class="app-title">SceneSlice</h3>
+              <p class="app-tagline">Intelligent Scene Splitting &amp; B-Roll Extraction Workstation</p>
+              <p class="app-pitch">
+                Stop wasting hours scrubbing timelines and manually marking in/out points. SceneSlice uses computer-vision content detection to identify true cinematic camera cuts, strips audio automatically, scrambles filenames, and exports a clean, ready-to-use B-roll bank.
+              </p>
+
+              <div class="app-features-grid">
+                <div class="app-feature-item">
+                  <div class="feature-icon-box">🎯</div>
+                  <div class="feature-texts">
+                    <span class="feature-title">AI Cut Detection</span>
+                    <span class="feature-desc">PySceneDetect visual variance catches real shot transitions</span>
+                  </div>
+                </div>
+
+                <div class="app-feature-item">
+                  <div class="feature-icon-box">⚡</div>
+                  <div class="feature-texts">
+                    <span class="feature-title">GPU NVENC + CUDA</span>
+                    <span class="feature-desc">Blazing encoding with 12-core CPU fallback</span>
+                  </div>
+                </div>
+
+                <div class="app-feature-item">
+                  <div class="feature-icon-box">🔇</div>
+                  <div class="feature-texts">
+                    <span class="feature-title">Auto Audio Stripping</span>
+                    <span class="feature-desc">Removes audio cleanly for instant voiceover editing</span>
+                  </div>
+                </div>
+
+                <div class="app-feature-item">
+                  <div class="feature-icon-box">🔒</div>
+                  <div class="feature-texts">
+                    <span class="feature-title">Random Naming</span>
+                    <span class="feature-desc">8-character cryptographic names break sequence tracking</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="app-specs-strip">
+                <span class="spec-pill">Supports .mp4, .mov, .mkv, .avi, .webm</span>
+                <span class="spec-pill">Supports Up to 3 Parallel Jobs (Compatible GPU)</span>
+                <span class="spec-pill">Max Duration Filtering</span>
+              </div>
+            </div>
+
+            <div class="app-cta-row">
+              <a href="https://github.com/AliHasan7671/sceneslice-releases/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                Download for Windows (.exe)
+              </a>
+              <button type="button" class="btn btn-secondary" data-open-modal="scenesliceModal">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="16" x2="12" y2="12"></line>
+                  <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                </svg>
+                Technical Specs
+              </button>
+              <a href="https://github.com/AliHasan7671/sceneslice-releases" target="_blank" rel="noopener noreferrer" class="btn btn-brand-soft">
+                Releases &amp; Changelog
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- App 2: Ali TTS Studio -->
+        <article class="app-card" id="alitts">
+          <div class="app-preview-col">
+            <a href="assets/alitts.png" class="app-image-wrap" data-lightbox data-caption="Ali TTS Studio — High-Performance Desktop AI Text-to-Speech Workstation" title="Click to view full screenshot in lightbox">
+              <img src="assets/alitts.png" alt="Ali TTS Studio Speech Generator Interface" class="app-image" loading="lazy">
+            </a>
+            <div class="app-floating-badge">
+              <span class="status-dot"></span> 400+ Microsoft Neural Voices
+            </div>
+          </div>
+
+          <div class="app-info-col">
+            <div>
+              <div class="app-top-meta">
+                <span class="badge badge-indigo">AI Speech Workstation</span>
+                <span class="badge badge-neutral">Windows 10 / 11 (64-bit)</span>
+                <span class="badge badge-emerald">Zero Character Caps</span>
+              </div>
+              <h3 class="app-title">Ali TTS Studio</h3>
+              <p class="app-tagline">High-Performance Desktop AI Text-to-Speech Workstation</p>
+              <p class="app-pitch">
+                Transforms full scripts, long articles, and book chapters into studio-grade voiceovers using Microsoft AI neural voice models. Features natural boundary sectioning, pitch and speed tuning, and lossless audio stitching.
+              </p>
+
+              <div class="app-features-grid">
+                <div class="app-feature-item">
+                  <div class="feature-icon-box">🎙️</div>
+                  <div class="feature-texts">
+                    <span class="feature-title">400+ Neural Voices</span>
+                    <span class="feature-desc">100+ languages, dialects &amp; realistic accents</span>
+                  </div>
+                </div>
+
+                <div class="app-feature-item">
+                  <div class="feature-icon-box">🧠</div>
+                  <div class="feature-texts">
+                    <span class="feature-title">Smart Boundary Partitioning</span>
+                    <span class="feature-desc">Acoustic chunking by sentence &amp; paragraph breaks</span>
+                  </div>
+                </div>
+
+                <div class="app-feature-item">
+                  <div class="feature-icon-box">🎼</div>
+                  <div class="feature-texts">
+                    <span class="feature-title">Lossless Audio Stitching</span>
+                    <span class="feature-desc">Seamlessly merges multi-part speech sections into one continuous studio MP3</span>
+                  </div>
+                </div>
+
+                <div class="app-feature-item">
+                  <div class="feature-icon-box">🎧</div>
+                  <div class="feature-texts">
+                    <span class="feature-title">In-App Audio Player</span>
+                    <span class="feature-desc">Built-in timeline scrubbing, instant preview, and zero file locks</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="app-specs-strip">
+                <span class="spec-pill">Speed / Pitch / Volume Modulation</span>
+                <span class="spec-pill">Auto Folder: Desktop/alitts</span>
+                <span class="spec-pill">Real-Time Duration Estimator</span>
+              </div>
+            </div>
+
+            <div class="app-cta-row">
+              <a href="https://github.com/AliHasan7671/alitts-releases/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                Download for Windows (.exe)
+              </a>
+              <button type="button" class="btn btn-secondary" data-open-modal="alittsModal">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="16" x2="12" y2="12"></line>
+                  <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                </svg>
+                Technical Specs
+              </button>
+              <a href="https://github.com/AliHasan7671/alitts-releases" target="_blank" rel="noopener noreferrer" class="btn btn-brand-soft">
+                Releases &amp; Changelog
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- App 3: AliVid -->
+        <article class="app-card" id="alivid">
+          <div class="app-preview-col">
+            <a href="assets/alivid.png" class="app-image-wrap" data-lightbox data-caption="AliVid — Automated Desktop Video Assembler &amp; Multi-Job Rendering Workstation" title="Click to view full screenshot in lightbox">
+              <img src="assets/alivid.png" alt="AliVid Automated Desktop Video Assembler Interface" class="app-image" loading="lazy">
+            </a>
+            <div class="app-floating-badge">
+              <span class="status-dot"></span> NVIDIA NVENC Accelerated
+            </div>
+          </div>
+
+          <div class="app-info-col">
+            <div>
+              <div class="app-top-meta">
+                <span class="badge badge-cyan">Windows 64-bit Workstation</span>
+                <span class="badge badge-neutral">Windows 10 / 11</span>
+                <span class="badge badge-emerald">Multi-Job Pipeline</span>
+              </div>
+              <h3 class="app-title">AliVid</h3>
+              <p class="app-tagline">Automated Desktop Video Assembler &amp; Multi-Job Rendering Workstation</p>
+              <p class="app-pitch">
+                Stop manually stitching voiceovers and B-roll clips on a timeline. Drop your voiceover audio parts and silent B-roll clips into AliVid, and it automatically matches clip pacing to your voiceover duration, applies seamless FFmpeg transitions, places your brand logo watermark, and renders crisp 1080p MP4 videos using NVIDIA NVENC GPU acceleration.
+              </p>
+
+              <div class="app-features-grid">
+                <div class="app-feature-item">
+                  <div class="feature-icon-box">⚡</div>
+                  <div class="feature-texts">
+                    <span class="feature-title">NVIDIA NVENC + libx264</span>
+                    <span class="feature-desc">GPU-accelerated Full HD (1920×1080 @ 30fps) rendering with automatic CPU fallback.</span>
+                  </div>
+                </div>
+
+                <div class="app-feature-item">
+                  <div class="feature-icon-box">🎞️</div>
+                  <div class="feature-texts">
+                    <span class="feature-title">Smart Timeline &amp; Transitions</span>
+                    <span class="feature-desc">Auto-fits B-roll to natural-sorted voiceover parts with Crossfade, Fade Through Black, Mixed, or direct concat modes.</span>
+                  </div>
+                </div>
+
+                <div class="app-feature-item">
+                  <div class="feature-icon-box">🖼️</div>
+                  <div class="feature-texts">
+                    <span class="feature-title">Brand Logo Watermarking</span>
+                    <span class="feature-desc">Live mini thumbnail preview with padded corner placement (Top-Left, Top-Right, Bottom-Left, Bottom-Right, or All) and per-session carry-over.</span>
+                  </div>
+                </div>
+
+                <div class="app-feature-item">
+                  <div class="feature-icon-box">🗂️</div>
+                  <div class="feature-texts">
+                    <span class="feature-title">Up to 8 Tabbed Jobs &amp; Queue Scaling</span>
+                    <span class="feature-desc">Sequential Render All queue with dynamic Force Render parallel scaling, per-job logs, MP4 metadata embedding, and isolated folder memory.</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="app-specs-strip">
+                <span class="spec-pill">Audio: .mp3, .wav, .m4a, .aac, .flac, .ogg</span>
+                <span class="spec-pill">Video: .mp4, .mov, .mkv, .avi, .webm</span>
+                <span class="spec-pill">Up to 8 Independent Jobs</span>
+                <span class="spec-pill">Output: 1920×1080 @ 30fps MP4</span>
+                <span class="spec-pill">Auto Folder: Desktop/AliVid</span>
+              </div>
+            </div>
+
+            <div class="app-cta-row">
+              <a href="https://github.com/AliHasan7671/alivid-releases/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                Download for Windows (.exe)
+              </a>
+              <button type="button" class="btn btn-secondary" data-open-modal="alividModal">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="16" x2="12" y2="12"></line>
+                  <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                </svg>
+                Technical Specs
+              </button>
+              <a href="https://github.com/AliHasan7671/alivid-releases" target="_blank" rel="noopener noreferrer" class="btn btn-brand-soft">
+                Releases &amp; Changelog
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Android Custom ROMs & Systems Engineering -->
+  <section class="section" id="roms">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Open Source &amp; Systems</span>
+        <h2 class="section-title">Android ROM &amp; Kernel Development</h2>
+        <p class="section-desc">
+          Low-level mobile OS engineering, Qualcomm Snapdragon device trees, custom kernel tweaking, and AOSP tree maintenance.
+        </p>
+      </div>
+
+      <div class="roms-grid">
+        <!-- FeatherROM -->
+        <div class="rom-card">
+          <div>
+            <div class="rom-card-header">
+              <div class="rom-title-box">
+                <div class="rom-icon">🪶</div>
+                <div>
+                  <h3 class="rom-title">FeatherROM</h3>
+                  <span class="badge badge-brand">Custom Android OS</span>
+                </div>
+              </div>
+            </div>
+            <p class="rom-desc">
+              An ultra-clean, debloated custom Android distribution built from source. Focused on light system overhead, battery efficiency, smooth animations, and zero unnecessary background daemon clutter.
+            </p>
+            <div class="rom-tags">
+              <span class="rom-tag">AOSP</span>
+              <span class="rom-tag">Battery Optimization</span>
+              <span class="rom-tag">Minimalist UI</span>
+              <span class="rom-tag">Android 13 / 14</span>
+            </div>
+          </div>
+          <a href="https://github.com/FeatherROM" target="_blank" rel="noopener noreferrer" class="rom-link-action">
+            Explore FeatherROM on GitHub
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <!-- JARVIS-ROM -->
+        <div class="rom-card">
+          <div>
+            <div class="rom-card-header">
+              <div class="rom-title-box">
+                <div class="rom-icon">🤖</div>
+                <div>
+                  <h3 class="rom-title">JARVIS-ROM</h3>
+                  <span class="badge badge-indigo">Feature-Packed ROM</span>
+                </div>
+              </div>
+            </div>
+            <p class="rom-desc">
+              Engineered for power users and DIY Android enthusiasts. Integrates granular system-level performance toggles, enhanced memory management, custom telemetry blockers, and UI personalization frameworks.
+            </p>
+            <div class="rom-tags">
+              <span class="rom-tag">AOSP / CAF</span>
+              <span class="rom-tag">Performance Tweaks</span>
+              <span class="rom-tag">Power User UI</span>
+              <span class="rom-tag">Open Source</span>
+            </div>
+          </div>
+          <a href="https://github.com/JARVIS-ROM/" target="_blank" rel="noopener noreferrer" class="rom-link-action">
+            Explore JARVIS-ROM on GitHub
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Device Trees & Kernel: Redmi Note 12 4G (tapas) -->
+        <div class="rom-card">
+          <div>
+            <div class="rom-card-header">
+              <div class="rom-title-box">
+                <div class="rom-icon">⚙️</div>
+                <div>
+                  <h3 class="rom-title">Xiaomi Redmi Note 12 4G</h3>
+                  <span class="badge badge-cyan">tapas / topaz</span>
+                </div>
+              </div>
+            </div>
+            <p class="rom-desc">
+              Complete device tree, kernel build architecture, and vendor tree bringing up custom ROMs on Snapdragon 685. Includes hardware Dolby Atmos integration and upstream Linux kernel patches.
+            </p>
+            <div class="rom-tags">
+              <span class="rom-tag">Device Tree</span>
+              <span class="rom-tag">Kernel 5.4 / 5.15</span>
+              <span class="rom-tag">Dolby HAL</span>
+              <span class="rom-tag">Vendor Blobs</span>
+            </div>
+          </div>
+          <a href="https://github.com/AliHasan7671/android_device_xiaomi_tapas" target="_blank" rel="noopener noreferrer" class="rom-link-action">
+            View Device Tree Repository
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Community ROM Ecosystems -->
+        <div class="rom-card">
+          <div>
+            <div class="rom-card-header">
+              <div class="rom-title-box">
+                <div class="rom-icon">🌐</div>
+                <div>
+                  <h3 class="rom-title">Custom ROM Ecosystems</h3>
+                  <span class="badge badge-emerald">Contributions</span>
+                </div>
+              </div>
+            </div>
+            <p class="rom-desc">
+              Extensive hands-on maintenance, source compiling, and bug-fixing contributions across major community Android ROMs including <strong>OmniROM</strong>, <strong>PixelOS</strong>, and <strong>LineageOS</strong>.
+            </p>
+            <div class="rom-tags">
+              <span class="rom-tag">OmniROM</span>
+              <span class="rom-tag">PixelOS</span>
+              <span class="rom-tag">LineageOS</span>
+              <span class="rom-tag">SELinux Policies</span>
+            </div>
+          </div>
+          <a href="https://github.com/AliHasan7671" target="_blank" rel="noopener noreferrer" class="rom-link-action">
+            Browse All 90+ Repos on GitHub
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Ecosystem Banner -->
+      <div class="ecosystem-banner">
+        <div class="ecosystem-text">
+          <h4>Active in Open Source Mobile Architecture</h4>
+          <p>Compiling clean source, maintaining device trees, and diagnosing low-level kernel panics since 2018.</p>
+        </div>
+        <div class="ecosystem-badges">
+          <span class="badge badge-brand">AOSP</span>
+          <span class="badge badge-indigo">LineageOS</span>
+          <span class="badge badge-cyan">PixelOS</span>
+          <span class="badge badge-amber">OmniROM</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Freelance Services Section -->
+  <section class="section section-alt" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Freelance Services</span>
+        <h2 class="section-title">Web Server Maintenance &amp; Infrastructure</h2>
+        <p class="section-desc">
+          Professional, fast-turnaround server administration, web hosting troubleshooting, and WordPress performance engineering.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1: Web Server Setup & Maintenance -->
+        <div class="service-card">
+          <div class="service-icon-wrap">🖥️</div>
+          <h3 class="service-title">Linux Web Server Setup &amp; Hardening</h3>
+          <p class="service-desc">
+            Production-grade server installations and configuration on Ubuntu, Debian, CentOS, or RHEL. Complete setup of Nginx, Apache, or Caddy reverse proxies.
+          </p>
+          <ul class="service-checklist">
+            <li class="service-check-item"><span class="check-icon">✓</span> Nginx &amp; Apache Tuning</li>
+            <li class="service-check-item"><span class="check-icon">✓</span> Free SSL / Let's Encrypt Setup</li>
+            <li class="service-check-item"><span class="check-icon">✓</span> UFW Firewall &amp; SSH Security</li>
+            <li class="service-check-item"><span class="check-icon">✓</span> PHP-FPM &amp; MySQL Optimization</li>
+          </ul>
+        </div>
+
+        <!-- Service 2: Hosting Issues & Migrations -->
+        <div class="service-card">
+          <div class="service-icon-wrap">🌐</div>
+          <h3 class="service-title">Hosting Issues &amp; Migrations</h3>
+          <p class="service-desc">
+            Fixing broken domain routings, DNS records, 502/504 Bad Gateways, and executing seamless zero-downtime website and database transfers across hosts.
+          </p>
+          <ul class="service-checklist">
+            <li class="service-check-item"><span class="check-icon">✓</span> Zero-Downtime Host Migration</li>
+            <li class="service-check-item"><span class="check-icon">✓</span> DNS, A-Record &amp; MX Resolution</li>
+            <li class="service-check-item"><span class="check-icon">✓</span> cPanel / Plesk / CloudPanel</li>
+            <li class="service-check-item"><span class="check-icon">✓</span> 500 &amp; 502 Gateway Error Fixes</li>
+          </ul>
+        </div>
+
+        <!-- Service 3: WordPress Installation & Bug Fixes -->
+        <div class="service-card">
+          <div class="service-icon-wrap">🛠️</div>
+          <h3 class="service-title">WordPress Bug Fixes &amp; Speed</h3>
+          <p class="service-desc">
+            Rapid diagnosis and remediation for critical WordPress crashes, White Screen of Death (WSOD), theme/plugin conflicts, and memory limit exhausts.
+          </p>
+          <ul class="service-checklist">
+            <li class="service-check-item"><span class="check-icon">✓</span> White Screen of Death (WSOD)</li>
+            <li class="service-check-item"><span class="check-icon">✓</span> Database Connection Errors</li>
+            <li class="service-check-item"><span class="check-icon">✓</span> Plugin &amp; Theme Conflict Debug</li>
+            <li class="service-check-item"><span class="check-icon">✓</span> Core Web Vitals &amp; PageSpeed</li>
+          </ul>
+        </div>
+
+        <!-- Service 4: Server Health & Security Maintenance -->
+        <div class="service-card">
+          <div class="service-icon-wrap">🛡️</div>
+          <h3 class="service-title">Ongoing Server Maintenance</h3>
+          <p class="service-desc">
+            Routine health checks, disk usage cleanup, automated daily cloud backups, database re-indexing, and vulnerability patching to keep sites online 24/7.
+          </p>
+          <ul class="service-checklist">
+            <li class="service-check-item"><span class="check-icon">✓</span> Automated Backup Pipelines</li>
+            <li class="service-check-item"><span class="check-icon">✓</span> Disk &amp; Memory Leak Cleanup</li>
+            <li class="service-check-item"><span class="check-icon">✓</span> Malware &amp; Backdoor Removal</li>
+            <li class="service-check-item"><span class="check-icon">✓</span> 24/7 Uptime Monitoring Setup</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Direct Freelance Banner -->
+      <div class="freelance-banner">
+        <div class="freelance-banner-content">
+          <h3>Need Server Support or an Urgent Fix?</h3>
+          <p>Available for freelance contracts, emergency website rescue, or infrastructure consulting.</p>
+        </div>
+        <a href="#contact" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+          Get in Touch / Hire Me
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me & Technical Skills -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Profile &amp; Technical Foundation</span>
+        <h2 class="section-title">Academic Background &amp; Skillset</h2>
+        <p class="section-desc">
+          Rooted in formal computer science fundamentals with deep practical execution across desktop programming, Linux systems, and mobile kernels.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Education Card -->
+        <div class="about-card">
+          <div class="about-header">
+            <div class="edu-badge-icon">🎓</div>
+            <div>
+              <h3 class="edu-title">MSCS Graduate</h3>
+              <p class="edu-subtitle">Master of Science in Computer Science</p>
+            </div>
+          </div>
+          <p class="about-bio">
+            Graduated with an advanced degree in Computer Science, focusing on operating systems architecture, computer vision algorithms, and distributed systems.
+          </p>
+          <ul class="about-highlights">
+            <li class="highlight-row">
+              <span class="highlight-dot"></span>
+              <span><strong>Systems Programming:</strong> Concurrency, memory optimization, POSIX/Win32 APIs, and low-latency audio/video pipelines.</span>
+            </li>
+            <li class="highlight-row">
+              <span class="highlight-dot"></span>
+              <span><strong>Hardware &amp; Acceleration:</strong> NVIDIA NVENC hardware video encoding, CUDA decoding, and multi-core CPU threading.</span>
+            </li>
+            <li class="highlight-row">
+              <span class="highlight-dot"></span>
+              <span><strong>Open Source Contributor:</strong> Over 90 public repositories spanning Android HAL, custom kernels, and utility tools.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Technical Skill Clusters -->
+        <div class="skills-container">
+          <div class="skill-cluster">
+            <h4 class="cluster-title">
+              <span>🖥️</span> Desktop &amp; Video / Audio Engineering
+            </h4>
+            <div class="skill-pills">
+              <span class="skill-pill">Python 3.12+</span>
+              <span class="skill-pill">CustomTkinter</span>
+              <span class="skill-pill">FFmpeg Engine</span>
+              <span class="skill-pill">PySceneDetect</span>
+              <span class="skill-pill">OpenCV</span>
+              <span class="skill-pill">NVIDIA NVENC / CUDA</span>
+              <span class="skill-pill">Windows Desktop APIs</span>
+            </div>
+          </div>
+
+          <div class="skill-cluster">
+            <h4 class="cluster-title">
+              <span>📱</span> Android OS &amp; Low-Level Systems
+            </h4>
+            <div class="skill-pills">
+              <span class="skill-pill">AOSP Compilation</span>
+              <span class="skill-pill">Linux Kernel Patching</span>
+              <span class="skill-pill">Device Trees (DTS)</span>
+              <span class="skill-pill">HAL &amp; Vendor Blobs</span>
+              <span class="skill-pill">LineageOS &amp; PixelOS</span>
+              <span class="skill-pill">C / C++</span>
+              <span class="skill-pill">Bash / Shell Scripting</span>
+              <span class="skill-pill">ADB &amp; Fastboot</span>
+            </div>
+          </div>
+
+          <div class="skill-cluster">
+            <h4 class="cluster-title">
+              <span>☁️</span> Web Infrastructure &amp; CMS
+            </h4>
+            <div class="skill-pills">
+              <span class="skill-pill">Linux (Ubuntu, Debian)</span>
+              <span class="skill-pill">Nginx &amp; Apache</span>
+              <span class="skill-pill">Caddy Server</span>
+              <span class="skill-pill">WordPress Engineering</span>
+              <span class="skill-pill">MySQL / MariaDB</span>
+              <span class="skill-pill">PHP &amp; PHP-FPM</span>
+              <span class="skill-pill">DNS &amp; Cloudflare</span>
+              <span class="skill-pill">SSL / TLS Hardening</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Connect Section -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="contact-card">
+        <span class="section-tag">Direct Communication</span>
+        <h2 class="contact-headline">Let's Build Something Great</h2>
+        <p class="contact-subtext">
+          Whether you want to collaborate on open-source software, need desktop app licenses, or have an urgent web server issue, reach out directly.
+        </p>
+
+        <div class="social-grid">
+          <!-- Fiverr -->
+          <a href="https://www.fiverr.com/alihasan7671" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Fiverr Profile">
+            <svg viewBox="0 0 24 24" width="20" height="20">
+              <path fill="#1dbf73" d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0z"/>
+              <path fill="#ffffff" d="M16.5 7.5h-1.8c-.8 0-1.2.4-1.2 1.2v.8h2.8v2h-2.8v5h-2.2v-5H9.5v-2h1.8v-.8c0-1.8 1.1-3.2 3.2-3.2h2v2z"/>
+            </svg>
+            Fiverr (@alihasan7671)
+          </a>
+
+          <!-- GitHub -->
+          <a href="https://github.com/AliHasan7671" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub Profile">
+            <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub (@AliHasan7671)
+          </a>
+
+          <!-- LinkedIn -->
+          <a href="https://linkedin.com/in/alihasan7671" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn Profile">
+            <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            LinkedIn
+          </a>
+
+          <!-- Twitter / X -->
+          <a href="https://twitter.com/alihasan7671" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Twitter X Profile">
+            <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            Twitter / X
+          </a>
+
+          <!-- Facebook -->
+          <a href="https://fb.com/alihasan7671" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook Profile">
+            <svg viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+            Facebook
+          </a>
+        </div>
+
+        <div>
+          <div class="copy-email-box">
+            <span>ahb7671@gmail.com</span>
+            <button type="button" class="copy-btn" id="copyEmailBtn" data-email="ahb7671@gmail.com">Copy Email</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        © 2026 Ali Hasan. All rights reserved.
+      </p>
+      <ul class="footer-links">
+        <li><a href="#apps" class="footer-link">Applications</a></li>
+        <li><a href="#roms" class="footer-link">Android ROMs</a></li>
+        <li><a href="#services" class="footer-link">Freelance</a></li>
+        <li><a href="https://github.com/AliHasan7671" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Modal 1: SceneSlice Technical Breakdown -->
+  <div class="modal-backdrop" id="scenesliceModal" role="dialog" aria-modal="true" aria-labelledby="ssModalTitle">
+    <div class="modal-window">
+      <div class="modal-header">
+        <div class="modal-header-info">
+          <h3 id="ssModalTitle">SceneSlice — Technical Specifications &amp; Pipeline</h3>
+          <p>Desktop Video Splitting &amp; B-Roll Extraction Workstation</p>
+        </div>
+        <button class="modal-close-btn" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <div>
+          <h4 class="modal-section-title"><span>⚙️</span> Technical Specifications</h4>
+          <table class="spec-table">
+            <tbody>
+              <tr>
+                <td>Operating System</td>
+                <td>Windows 10 / Windows 11 (64-bit) with Per-Monitor DPI Scaling</td>
+              </tr>
+              <tr>
+                <td>Input Video Formats</td>
+                <td>.mp4, .mov, .mkv, .avi, .webm, .flv</td>
+              </tr>
+              <tr>
+                <td>Output Format</td>
+                <td>Native resolution .mp4 (H.264 video stream, strictly stripped audio)</td>
+              </tr>
+              <tr>
+                <td>Hardware Acceleration</td>
+                <td>NVIDIA NVENC (<code>h264_nvenc</code>, p4 preset, cq 23) + CUDA GPU decoding</td>
+              </tr>
+              <tr>
+                <td>Software Fallback</td>
+                <td>Optimized multi-threaded <code>libx264</code> CPU engine (up to 12 threads)</td>
+              </tr>
+              <tr>
+                <td>Detection Engine</td>
+                <td>PySceneDetect Content Detection (frame-by-frame visual difference analysis)</td>
+              </tr>
+              <tr>
+                <td>Concurrency Model</td>
+                <td>Supports up to 3 concurrent parallel Job Tabs with hardware acceleration</td>
+              </tr>
+              <tr>
+                <td>File Anonymization</td>
+                <td>Cryptographically secure 8-character randomized naming (e.g. <code>k9x2m1a7.mp4</code>)</td>
+              </tr>
+              <tr>
+                <td>Licensing &amp; Updates</td>
+                <td>Machine-bound hardware license verification + GitHub Releases auto-updater</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div>
+          <h4 class="modal-section-title"><span>🔄</span> How the Extraction Workflow Works</h4>
+          <div class="workflow-steps">
+            <div class="step-card">
+              <span class="step-badge">Step 1</span>
+              <h5>Load Source Media</h5>
+              <p>Load single or batch video files across formats into Job Tabs (allows running up to 3 concurrent jobs when supported GPU is active).</p>
+            </div>
+            <div class="step-card">
+              <span class="step-badge">Step 2</span>
+              <h5>Configure Rules</h5>
+              <p>Adjust Cut Sensitivity, specify Max Scene Duration (drops long shots), and set clip limits.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-badge">Step 3</span>
+              <h5>One-Click Extraction</h5>
+              <p>SceneSlice scans cut points, strips audio, scrambles file names, and parallel-exports silent B-roll into one folder.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <a href="https://github.com/AliHasan7671/sceneslice-releases/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Download for Windows (.exe)
+        </a>
+        <button class="btn btn-secondary" data-close-modal>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2: Ali TTS Studio Technical Breakdown -->
+  <div class="modal-backdrop" id="alittsModal" role="dialog" aria-modal="true" aria-labelledby="ttsModalTitle">
+    <div class="modal-window">
+      <div class="modal-header">
+        <div class="modal-header-info">
+          <h3 id="ttsModalTitle">Ali TTS Studio — Technical Specifications &amp; Architecture</h3>
+          <p>High-Performance Desktop AI Text-to-Speech Workstation</p>
+        </div>
+        <button class="modal-close-btn" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <div>
+          <h4 class="modal-section-title"><span>⚙️</span> Technical Specifications</h4>
+          <table class="spec-table">
+            <tbody>
+              <tr>
+                <td>Operating System</td>
+                <td>Windows 10 &amp; Windows 11 (64-bit)</td>
+              </tr>
+              <tr>
+                <td>TTS Engine</td>
+                <td>Microsoft Neural TTS Architecture (over 400+ voices across 100+ languages)</td>
+              </tr>
+              <tr>
+                <td>Text Processing</td>
+                <td>Intelligent Boundary Chunking (~3,000 chars) respecting sentence &amp; paragraph syntax</td>
+              </tr>
+              <tr>
+                <td>Audio Processing Engine</td>
+                <td>Lossless audio concatenation pipeline (zero clicks, pops, or stutters)</td>
+              </tr>
+              <tr>
+                <td>In-App Playback Engine</td>
+                <td>Native Windows low-latency in-app audio player with interactive scrubber and zero file locking</td>
+              </tr>
+              <tr>
+                <td>Audio Output Format</td>
+                <td>Studio-grade high-bitrate MP3 recordings</td>
+              </tr>
+              <tr>
+                <td>Destination Routing</td>
+                <td>Automatic saving to <code>C:\Users\&lt;Username&gt;\Desktop\alitts</code> with overwrite safety guards</td>
+              </tr>
+              <tr>
+                <td>Acoustic Tuning</td>
+                <td>Speech rate (-50% to +100%), Pitch (-50Hz to +50Hz), Volume (-50% to +50%)</td>
+              </tr>
+              <tr>
+                <td>Licensing &amp; Updates</td>
+                <td>Hardware-tied machine license verification + direct GitHub Releases distribution</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div>
+          <h4 class="modal-section-title"><span>🔄</span> How the Synthesis Pipeline Works</h4>
+          <div class="workflow-steps">
+            <div class="step-card">
+              <span class="step-badge">Step 1</span>
+              <h5>Paste Script &amp; Select Voice</h5>
+              <p>Type or paste long scripts. Filter 400+ Microsoft neural voices by language, gender, and test quick previews.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-badge">Step 2</span>
+              <h5>Fine-Tune Modulation</h5>
+              <p>Set custom speed, pitch, and gain. Real-time counter tracks total words and calculates expected spoken duration.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-badge">Step 3</span>
+              <h5>Generate &amp; Merge</h5>
+              <p>Workstation synthesizes sections concurrently, stitches them into a continuous master MP3, and dumps it right to your Desktop.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <a href="https://github.com/AliHasan7671/alitts-releases/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Download for Windows (.exe)
+        </a>
+        <button class="btn btn-secondary" data-close-modal>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3: AliVid Technical Breakdown -->
+  <div class="modal-backdrop" id="alividModal" role="dialog" aria-modal="true" aria-labelledby="alividModalTitle">
+    <div class="modal-window">
+      <div class="modal-header">
+        <div class="modal-header-info">
+          <h3 id="alividModalTitle">AliVid (v1.0.0) — Technical Specifications &amp; Pipeline</h3>
+          <p>Automated Desktop Video Assembler &amp; Multi-Job Rendering Workstation</p>
+        </div>
+        <button class="modal-close-btn" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <div>
+          <h4 class="modal-section-title"><span>⚙️</span> Technical Specifications</h4>
+          <table class="spec-table">
+            <tbody>
+              <tr>
+                <td>Operating System</td>
+                <td>Windows 10 &amp; Windows 11 (64-bit)</td>
+              </tr>
+              <tr>
+                <td>Pipeline &amp; Output</td>
+                <td>1920×1080 @ 30fps MP4, natural part sorting (<code>voice.mp3</code>, <code>voice (1).mp3</code>, ...), automatic clip shuffling, looping, and trimming to audio length</td>
+              </tr>
+              <tr>
+                <td>Transitions</td>
+                <td>Configurable transition duration (<code>0.5s</code> default): Crossfade, Fade through black, Mixed, or None (direct concat)</td>
+              </tr>
+              <tr>
+                <td>Hardware Acceleration</td>
+                <td>NVIDIA NVENC GPU encoding with automatic multi-threaded <code>libx264</code> CPU fallback</td>
+              </tr>
+              <tr>
+                <td>Supported Formats</td>
+                <td>Audio: <code>.mp3</code>, <code>.wav</code>, <code>.m4a</code>, <code>.aac</code>, <code>.flac</code>, <code>.ogg</code> &bull; Video: <code>.mp4</code>, <code>.mov</code>, <code>.mkv</code>, <code>.avi</code>, <code>.webm</code></td>
+              </tr>
+              <tr>
+                <td>Watermark &amp; Metadata</td>
+                <td>Optional PNG/JPG/WebP/BMP logo overlay with edge padding (<code>36×32</code> px) across any combination of corners (Top-Left, Top-Right, Bottom-Left, Bottom-Right, or All), plus automatic MP4 <code>artist</code>, <code>author</code>, <code>album</code>, and year-stamped <code>copyright</code> tags</td>
+              </tr>
+              <tr>
+                <td>Queue &amp; Concurrency</td>
+                <td>Up to 8 independent tabbed jobs; sequential <code>Render All</code> processing (1 job at a time by default) with dynamic <code>Force Render</code> slot scaling as jobs finish, plus separate persistent remembered folders for Audio, Video (remembers parent folder), and Logo</td>
+              </tr>
+              <tr>
+                <td>Packaging &amp; Output Path</td>
+                <td>Bundled <code>FFmpeg</code> / <code>FFprobe</code>; desktop output at <code>C:\Users\&lt;Username&gt;\Desktop\AliVid</code> with unique-filename and overwrite safety guards</td>
+              </tr>
+              <tr>
+                <td>Licensing &amp; Updates</td>
+                <td>Keygen machine licensing + SHA-256 verified auto-updates from <code>AliHasan7671/alivid-releases</code></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div>
+          <h4 class="modal-section-title"><span>🔄</span> How the Video Assembly Pipeline Works</h4>
+          <div class="workflow-steps">
+            <div class="step-card">
+              <span class="step-badge">Step 1</span>
+              <h5>Load Audio &amp; B-Roll</h5>
+              <p>Drop voiceover parts (natural-sorted automatically) and silent B-roll clips into up to 8 tabbed jobs with isolated remembered folders.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-badge">Step 2</span>
+              <h5>Set Transitions &amp; Branding</h5>
+              <p>Choose Crossfade, Fade through black, Mixed, or None (0.5s default), preview corner logo placement, and enter MP4 metadata tags.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-badge">Step 3</span>
+              <h5>Queue &amp; Render 1080p MP4</h5>
+              <p>Run Render All sequentially or Force Render parallel jobs on NVIDIA NVENC (with libx264 fallback) to export directly to Desktop\AliVid.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <a href="https://github.com/AliHasan7671/alivid-releases/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Download for Windows (.exe)
+        </a>
+        <button class="btn btn-secondary" data-close-modal>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Screenshot Lightbox -->
+  <div class="lightbox-backdrop" id="imageLightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <div class="lightbox-dialog">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close screenshot preview">&times;</button>
+      <img src="" alt="" class="lightbox-image" id="lightboxImg">
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-notice" id="toastNotification" role="alert" aria-live="assertive">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5">
+      <path d="M20 6L9 17l-5-5"></path>
+    </svg>
+    <span id="toastText">Action completed successfully!</span>
+  </div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
